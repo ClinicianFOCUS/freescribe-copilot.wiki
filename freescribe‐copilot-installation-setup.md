@@ -1,4 +1,3 @@
-# Freescribe-Copilot Installation
 source: https://github.com/ClinicianFOCUS/freescribe-copilot
 
 1. Go to the freescribe-copilot repository https://github.com/ClinicianFOCUS/freescribe-copilot
