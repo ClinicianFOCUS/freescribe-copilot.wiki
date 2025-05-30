@@ -1,6 +1,5 @@
-source: https://github.com/ClinicianFOCUS/freescribe-copilot
-Here is the link to the installation video: 🎦 
-https://stuconestogacon-my.sharepoint.com/:v:/g/personal/egarcia_conestogac_on_ca/ES7IkEGIczlPjrtxSG4fP_gBbZQXBciD_oF8CTIBZf8mYQ?e=ST3any
+(source)[https://github.com/ClinicianFOCUS/freescribe-copilot]
+(Here is the link to the installation video🎦)[https://stuconestogacon-my.sharepoint.com/:v:/g/personal/egarcia_conestogac_on_ca/ES7IkEGIczlPjrtxSG4fP_gBbZQXBciD_oF8CTIBZf8mYQ?e=ST3any[
 
 1. Go to the freescribe-copilot repository https://github.com/ClinicianFOCUS/freescribe-copilot
 2. Scroll down to the very end of the page until you get to the **Prerequisites** section; Follow the instructions found there.
