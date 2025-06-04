@@ -1,6 +1,8 @@
-[source](https://github.com/ClinicianFOCUS/freescribe-copilot)
+[Freescribe-Copilot Repo](https://github.com/ClinicianFOCUS/freescribe-copilot)
 
 [Here is the link to the installation video🎦](https://stuconestogacon-my.sharepoint.com/:v:/g/personal/egarcia_conestogac_on_ca/ES7IkEGIczlPjrtxSG4fP_gBbZQXBciD_oF8CTIBZf8mYQ?e=ST3any)
+
+_All of these are done in VSCode & Chrome_
 
 1. Go to the freescribe-copilot repository https://github.com/ClinicianFOCUS/freescribe-copilot
 2. Scroll down to the very end of the page until you get to the **Prerequisites** section; Follow the instructions found there.
@@ -44,3 +46,10 @@ _These instructions are done in the Chrome browser_
 1. If you DONT want to use Local LLM, turn it off
 2. Use this URL for the LLM Server URL: https://localhost:3334/v1
 3. Get the Server API Key from the docker logs of the "authentication-ollama" container under the local-llm-container (use the most recent one)
+
+## Restarting the Web Plugin/Extension (In 
+_When you save changes in the confuguration, it would ask you to restart the plugin/extension_
+
+1. Navigate to the Extensions -> Manage Extensions
+2. In the freescribe-copilot plugin, there should be a switch beside the Reset button
+3. Turn off the switch, then turn it on - it will restart the plugin/extension.
